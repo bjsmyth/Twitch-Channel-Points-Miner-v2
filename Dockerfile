@@ -28,9 +28,9 @@ RUN DEBIAN_FRONTEND=noninteractive apt-get install -qq -y --fix-missing --no-ins
     g++ \
     subversion \
     python3-dev \
-    python3.9 \
-    python3.9-dev \
-    python3.9-minimal \
+    python3.13 \
+    python3.13-dev \
+    python3.13-minimal \
   && if [ "${BUILDX_QEMU_ENV}" = "true" ] && [ "$(getconf LONG_BIT)" = "32" ]; then \
         pip install -U cryptography==3.3.2; \
      fi \
